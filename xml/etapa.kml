@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>La Calahorra</name>
+      <description>Salida de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>#ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.0872,37.1789,1181</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Collado del Alguacil</name>
+      <description>Meta de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>#ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.3691,37.1745,1876</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Güejar Sierra</name>
+      <description>Sprint intermedio - km 144.0</description>
+      <Style>
+        <IconStyle>
+          <color>#ffff0000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.440,37.160,1090</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Duque</name>
+      <description>Sprint intermedio - km 155.4</description>
+      <Style>
+        <IconStyle>
+          <color>#ffff0000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.47,37.14,1560</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 1</name>
+      <description>Punto anónimo - km 2.76</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.118132,37.178168,1201</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 2</name>
+      <description>Punto anónimo - km 4.15</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.132735,37.181221,1214</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 3</name>
+      <description>Punto anónimo - km 5.97</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.141181,37.172745,1250</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 4</name>
+      <description>Punto anónimo - km 7.30</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.152198,37.179903,1237</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 5</name>
+      <description>Punto anónimo - km 8.78</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.166155,37.175729,1246</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 6</name>
+      <description>Punto anónimo - km 12.3</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.154838,37.203337,1173</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 7</name>
+      <description>Punto anónimo - km 20.6</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.134571,37.275461,1044</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 8</name>
+      <description>Punto anónimo - km 22.6</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.121588,37.287374,933</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 9</name>
+      <description>Punto anónimo - km 28.7</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.170839,37.319810,912</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 10</name>
+      <description>Punto anónimo - km 32.7</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.208230,37.304589,935</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 11</name>
+      <description>Punto anónimo - km 44.3</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.315717,37.276539,1046</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 12</name>
+      <description>Punto anónimo - km 59.0</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.435354,37.216500,1061</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 13</name>
+      <description>Punto anónimo - km 72.6</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.527238,37.158118,742</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 14</name>
+      <description>Punto anónimo - km 78.8</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.588806,37.164985,692</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 15</name>
+      <description>Punto anónimo - km 82.9</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.566811,37.137599,733</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 16</name>
+      <description>Punto anónimo - km 87.0</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.530885,37.129930,876</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 17</name>
+      <description>Punto anónimo - km 92.2</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.499087,37.137618,1366</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 18</name>
+      <description>Punto anónimo - km 95.1</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.468931,37.137013,1459</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 19</name>
+      <description>Punto anónimo - km 98.3</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.487093,37.145706,1261</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 20</name>
+      <description>Punto anónimo - km 109</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.565723,37.160737,700</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 21</name>
+      <description>Punto anónimo - km 111</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.584546,37.155930,696</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 22</name>
+      <description>Punto anónimo - km 133</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.493972,37.156419,696</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 23</name>
+      <description>Punto anónimo - km 142</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.466653,37.163136,999</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 24</name>
+      <description>Punto anónimo - km 151</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.399430,37.132816,1336</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 25</name>
+      <description>Punto anónimo - km 161</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.466635,37.139157,1430</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 26</name>
+      <description>Punto anónimo - km 185</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.395051,37.169742,1430</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 27</name>
+      <description>Punto anónimo - km 188</description>
+      <Style>
+        <IconStyle>
+          <color>#ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.369136,37.174575,1876</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa</name>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-3.0872,37.1789,1181
+-3.118132,37.178168,1201
+-3.132735,37.181221,1214
+-3.141181,37.172745,1250
+-3.152198,37.179903,1237
+-3.166155,37.175729,1246
+-3.154838,37.203337,1173
+-3.134571,37.275461,1044
+-3.121588,37.287374,933
+-3.170839,37.319810,912
+-3.208230,37.304589,935
+-3.315717,37.276539,1046
+-3.435354,37.216500,1061
+-3.527238,37.158118,742
+-3.588806,37.164985,692
+-3.566811,37.137599,733
+-3.530885,37.129930,876
+-3.499087,37.137618,1366
+-3.468931,37.137013,1459
+-3.487093,37.145706,1261
+-3.565723,37.160737,700
+-3.584546,37.155930,696
+-3.493972,37.156419,696
+-3.466653,37.163136,999
+-3.399430,37.132816,1336
+-3.466635,37.139157,1430
+-3.395051,37.169742,1430
+-3.369136,37.174575,1876
+-3.3691,37.1745,1876</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

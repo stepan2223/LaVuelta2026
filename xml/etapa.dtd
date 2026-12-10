@@ -1,0 +1,90 @@
+<!ELEMENT etapa (
+    nombre,
+    numero,
+    longitud,
+    fecha,
+    ganador,
+    desnivel,
+    salida,
+    meta,
+    tipo,
+    referencias,
+    fotografias,
+    videos,
+    podcasts,
+    coordenadasSalida,
+    coordenadasMeta,
+    hitos,
+    puntosAnonimos,
+    clasificacionEtapa,
+    clasificacionGeneral,
+    clasificacionEquipos
+)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT ganador (tiempo, velocidadMedia)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+
+<!ELEMENT salida (#PCDATA)>
+<!ELEMENT meta (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotografias (foto+)>
+<!ELEMENT foto (#PCDATA)>
+
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+<!ELEMENT coordenadasSalida (longitud,latitud,altitud)>
+<!ELEMENT coordenadasMeta (longitud,latitud,altitud)>
+
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+<!ELEMENT hitos (sprintIntermedio*)>
+
+<!ELEMENT sprintIntermedio
+(nombre,longitud,latitud,altitud,distancia)>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (punto*)>
+
+<!ELEMENT punto
+(longitud,latitud,altitud,distancia)>
+
+<!ELEMENT clasificacionEtapa (ciclista+)>
+<!ELEMENT clasificacionGeneral (ciclista+)>
+
+<!ELEMENT ciclista (#PCDATA)>
+<!ATTLIST ciclista
+puesto CDATA #REQUIRED
+diferencia CDATA #IMPLIED>
+
+<!ELEMENT clasificacionEquipos (equipo+)>
+
+<!ELEMENT equipo (#PCDATA)>
+<!ATTLIST equipo
+puesto CDATA #REQUIRED
+diferencia CDATA #IMPLIED>

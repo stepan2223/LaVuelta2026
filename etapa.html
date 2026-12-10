@@ -1,0 +1,90 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Etapa</title>
+
+    <meta name="author" content="stepan maksymiuk" />
+    <meta name="description" content="Documento ETAPA del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="multimedia/favicon.png" type="image/png" />
+    
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <!--Hoja de estilos del proveedor de cartografía Leaflet 1.9.4 (última versión estable)-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <!--Biblioteca jQuery (antes que el resto de ficheros ECMAScript)-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+
+    <!--Biblioteca del proveedor de cartografía Leaflet 1.9.4-->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+
+    <!--Lectura del archivo XML de la etapa con API File-->
+    <script src="js/etapa.js" defer></script>
+
+    <!--Scripts del menú para móviles y del buscador-->
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html" title="Volver a la página principal">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información detallada de los ciclistas">Ciclista</a>
+            <a href="equipo.html" title="Información sobre los equipos participantes">Equipo</a>
+            <a href="etapa.html" title="Detalles y recorrido de la etapa" aria-current="page">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones generales y por categorías">Clasificaciones</a>
+            <a href="juegos.html" title="Sección de juegos interactivos">Juegos</a>
+            <a href="ayuda.html" title="Ayuda y accesibilidad del sitio web">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>|</li>
+            <li>Etapa</li>
+        </ol>
+    </nav>
+
+    <main>
+
+        <h2>Etapa</h2>
+
+        <label for="archivoXML">Selecciona el archivo xml de la etapa</label>
+        <input type="file" id="archivoXML" accept=".xml" />
+    
+    </main>
+    
+    <footer>
+        <p>Stepan Maksymiuk</p>
+        <address>
+            <a href="mailto:UO309076@uniovi.es">UO309076@uniovi.es</a>
+        </address>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,314 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Stepan Maksymiuk                 */
+/*  Correo electrónico (uniovi): uo309076@uniovi.es        */
+/*  Grupo de laboratorio: L-4                */
+/* ***************************************/
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Tarea 3.4: Situar el título en una fila independiente */
+/* Especificidad: 003 */
+section:has(picture) h3 {
+    flex-basis: 100%; /* Obliga al título a ocupar todo el ancho, empujando el resto abajo */
+    order: 1; /* Le damos el primer lugar en el orden de visualización */
+}
+
+/* Tarea 3.5: Reordenar los elementos - Fotografía a la izquierda */
+/* Especificidad: 003 */
+section:has(picture) picture {
+    order: 2; /* Se coloca justo debajo del h3, en la parte izquierda */
+}
+
+/* Tarea 3.5: Reordenar los elementos - Lista a la derecha */
+/* Especificidad: 003 */
+section:has(picture) ul {
+    order: 3; /* Se coloca a la derecha de la fotografía */
+    list-style: none;
+    padding-left: 0
+}
+
+/* Tarea 4.1: Distribución del apartado Multimedia en columna */
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column; /* Sitúa los elementos en vertical (en columna) */
+    align-items: flex-start; /* Evita que el vídeo/audio se estiren y los alinea al inicio (izquierda) */
+    gap: 15px; /* Espacio */
+}
+
+/* Tareas 5.2, 5.3, 5.4 y 5.6: Cuadrícula de alineación de corredores */
+/* Especificidad: 002 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* Tarea 5.6: Centrado horizontal y vertical con separación */
+    justify-items: center; 
+    align-items: center; 
+    gap: 1em; 
+}
+
+/* Tarea 5.5: Situar el título en una fila independiente */
+/* Especificidad: 003 */
+section:has(article) h3 {
+    grid-column: 1 / -1; /* Le dice que empiece en la primera línea y termine en la última */
+}
+
+/* Tareas 6.2 y 6.3: Estructura general con Grid Layout */
+/* Especificidad: 001 */
+body {
+    margin: 0; /* Tarea 6.3: Elimina los márgenes que el navegador pone por defecto */
+    min-height: 100vh; /* Tarea 6.2: El contenedor ocupa el 100% de la altura de la ventana (viewport height) */
+    display: grid;
+    
+    /* Definimos el "mapa" de las áreas */
+    grid-template-areas: 
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+        
+    /* Asignamos la altura a cada fila (auto, auto, auto, 1fr, auto) */
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* ASIGNACIÓN DE ÁREAS A LOS ELEMENTOS */
+
+/* P11 Ejercicio 1: área "herramientas" (Buscador y Admin) a la derecha, debajo de la cabecera,
+   con sus elementos en fila mediante Flexbox */
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    justify-self: end; /* Alineado al final del grid (derecha), donde estaba el Buscador */
+    display: flex; /* Dirección por defecto: row */
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em 0 0; /* Separación con la cabecera, las migas y el borde derecho */
+}
+
+/* El buscador solo mantiene su borde sólido: su posición la da el área herramientas */
+/* Especificidad: 001 */
+search {
+    border: 2px solid var(--color-principal);
+}
+
+/* El combinador '>' asegura que body es el contenedor directo y '+' que va tras las herramientas */
+/* Especificidad: 004 */
+body > div:has(search) + nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    min-width: 0; /* P11: impide que las tablas de texto (pre) ensanchen la columna del grid */
+    padding: 0 1.5em 2em 1.5em; /* Separación del contenido con los bordes laterales y con el pie */
+}
+
+/* P11: clasificaciones en texto preformateado (clasificaciones.php). Si no caben, se desplazan dentro de su caja */
+/* Especificidad: 001 */
+pre {
+    overflow-x: auto;
+}
+
+/* Tarea 6.2: área "cabecera" y Tareas 7.3, 7.4 y 7.7: cabecera flexible */
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em; 
+}
+
+/* Tarea 6.2: área "pie" y Tareas 7.5, 7.6 y 7.7: pie como contenedor flexible */
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column; /* Tarea 7.6: Distribuye en una única columna */
+    align-items: center; /* Tarea 7.6: Centra horizontalmente los elementos (en el eje transversal) */
+    padding: 1.5em; 
+    gap: 0.5em;
+}
+
+/* Ejercicio 10: Posicionamiento del formulario de juegos.html mediante Flexbox */
+
+/* Ancho del formulario ajustado a su contenido sin sobrepasar el ancho del dispositivo */
+/* Especificidad: 001 */
+form {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Contenedor flexible en columna: cada pregunta en una fila y su respuesta debajo */
+/* Especificidad: 002 */
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Los controles mantienen su tamaño natural y se alinean al inicio */
+    gap: 0.5em;
+    min-width: 0; /* Evita que el fieldset se ensanche más que el dispositivo */
+}
+
+/* Separación entre una pregunta y la anterior */
+/* Especificidad: 003 */
+form > fieldset > label {
+    margin-top: 0.75em;
+}
+
+/* Grupos de respuesta múltiple (radio y checkbox): también en columna y sin borde */
+/* Especificidad: 002 */
+fieldset > fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    border: none;
+    margin: 0.75em 0 0 0;
+    padding: 0;
+}
+
+/* Botón de envío centrado en el formulario y con ancho ajustado a su contenido */
+/* Especificidad: 002 */
+form button {
+    align-self: center;
+    width: fit-content;
+    margin-top: 1em;
+}
+
+/* P9 Ejercicio 3: el botón del menú no se muestra en escritorio */
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* P10 Ejercicio 5: contenedor del mapa dinámico de Leaflet (bloque anónimo div) */
+/* Especificidad: 002 */
+main > div {
+    height: 30em; /* El mapa necesita una altura explícita para mostrarse */
+    max-width: 60em;
+    margin-bottom: 1em;
+}
+
+/* MEDIA QUERIES */
+/* Tarea 9.1: Tablet (ancho igual o inferior a 1024px) */
+@media (max-width: 1024px) {
+    
+    /* Adaptabilidad general multimedia */
+    /* Especificidad: 001, 001 */
+    video, audio {
+        max-width: 100%; /* Garantiza que los reproductores nunca se salgan de la pantalla */
+    }
+
+    /* Ocultar las migas de navegación */
+    /* Especificidad: 004 (body + div + search + nav) */
+    body > div:has(search) + nav {
+        display: none;
+    }
+
+    /* Cuadrícula de corredores: 2 columnas */
+    /* Especificidad: 002 (section + article) */
+    section:has(article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Cabecera y herramientas en columna (en móviles se mantiene este comportamiento) */
+    /* Especificidad: 001, 002 */
+    header, div:has(search) {
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original row (por defecto) */
+        gap: 15px; /* Añade un poco de espacio entre el H1 y el menú */
+    }
+
+    /* P9 Ejercicio 3: botón del menú visible en tabletas */
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.75em;
+    }
+
+    /* Menú de navegación cerrado: no se muestra hasta pulsar el botón */
+    /* Especificidad: 002 (header nav) */
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    /* Menú de navegación abierto: en columna y con separación para pulsar cómodamente */
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75em;
+    }
+}
+
+/* Tarea 9.2: Dispositivos Móviles (ancho igual o inferior a 768px) */
+@media (max-width: 768px) {
+    
+    /* Cuadrícula de corredores: 1 columna */
+    /* Especificidad: 002 (section + article) */
+    section:has(article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+        /* Al no especificar filas, Grid crea automáticamente las 8 filas necesarias */
+    }
+
+    /* P9 Ejercicio 3: botón del menú visible en móviles */
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.75em */
+    }
+
+    /* Menú de navegación cerrado en móviles */
+    /* Especificidad: 002 (header nav) */
+    header nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none (tabletas) */
+    }
+
+    /* Menú de navegación abierto en móviles: en columna y con separación entre opciones */
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original flex (tabletas) */
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original column (tabletas) */
+        gap: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.75em */
+    }
+
+    /* P10 Ejercicio 1: la foto del carrusel ocupa todo el ancho de la pantalla del móvil */
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto; /* Mantiene la proporción de la foto */
+    }
+
+    /* P10 Ejercicio 4: las fotos y el gráfico de altimetría de etapa.html no superan el ancho del móvil */
+    /* Especificidad: 002 */
+    section img {
+        max-width: 100%;
+        height: auto; /* Mantiene la proporción */
+    }
+
+    /* P10 Ejercicio 4: los enlaces largos (URL de las referencias) se parten para no ensanchar la página */
+    /* Especificidad: 002 */
+    section a {
+        overflow-wrap: anywhere;
+    }
+
+    /* P10 Ejercicio 5: el mapa dinámico ocupa todo el ancho de la pantalla del móvil */
+    /* Especificidad: 002 */
+    main > div {
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 30em */
+        margin-left: -1.5em; /* Compensa el padding lateral de main */
+        margin-right: -1.5em;
+    }
+}

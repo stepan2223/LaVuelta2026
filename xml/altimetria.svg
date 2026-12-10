@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 1200 650" width="640" height="346.67">
+  <line x1="80" y1="500" x2="1160" y2="500" stroke="black" stroke-width="2" />
+  <line x1="80" y1="70" x2="80" y2="500" stroke="black" stroke-width="2" />
+  <line x1="80" y1="500.0" x2="1160" y2="500.0" stroke="lightgray" stroke-width="1" />
+  <text x="20" y="505.0" font-family="Verdana" font-size="12" style="none">0 m</text>
+  <line x1="80" y1="392.5" x2="1160" y2="392.5" stroke="lightgray" stroke-width="1" />
+  <text x="20" y="397.5" font-family="Verdana" font-size="12" style="none">500 m</text>
+  <line x1="80" y1="285.0" x2="1160" y2="285.0" stroke="lightgray" stroke-width="1" />
+  <text x="20" y="290.0" font-family="Verdana" font-size="12" style="none">1000 m</text>
+  <line x1="80" y1="177.5" x2="1160" y2="177.5" stroke="lightgray" stroke-width="1" />
+  <text x="20" y="182.5" font-family="Verdana" font-size="12" style="none">1500 m</text>
+  <line x1="80" y1="70.0" x2="1160" y2="70.0" stroke="lightgray" stroke-width="1" />
+  <text x="20" y="75.0" font-family="Verdana" font-size="12" style="none">2000 m</text>
+  <line x1="80.0" y1="70" x2="80.0" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="65.0" y="520" font-family="Verdana" font-size="11" style="none">0 km</text>
+  <line x1="194.8936170212766" y1="70" x2="194.8936170212766" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="179.8936170212766" y="520" font-family="Verdana" font-size="11" style="none">20 km</text>
+  <line x1="309.7872340425532" y1="70" x2="309.7872340425532" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="294.7872340425532" y="520" font-family="Verdana" font-size="11" style="none">40 km</text>
+  <line x1="424.6808510638298" y1="70" x2="424.6808510638298" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="409.6808510638298" y="520" font-family="Verdana" font-size="11" style="none">60 km</text>
+  <line x1="539.5744680851064" y1="70" x2="539.5744680851064" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="524.5744680851064" y="520" font-family="Verdana" font-size="11" style="none">80 km</text>
+  <line x1="654.468085106383" y1="70" x2="654.468085106383" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="639.468085106383" y="520" font-family="Verdana" font-size="11" style="none">100 km</text>
+  <line x1="769.3617021276596" y1="70" x2="769.3617021276596" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="754.3617021276596" y="520" font-family="Verdana" font-size="11" style="none">120 km</text>
+  <line x1="884.2553191489361" y1="70" x2="884.2553191489361" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="869.2553191489361" y="520" font-family="Verdana" font-size="11" style="none">140 km</text>
+  <line x1="999.1489361702128" y1="70" x2="999.1489361702128" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="984.1489361702128" y="520" font-family="Verdana" font-size="11" style="none">160 km</text>
+  <line x1="1114.0425531914893" y1="70" x2="1114.0425531914893" y2="500" stroke="lightgray" stroke-width="1" />
+  <text x="1099.0425531914893" y="520" font-family="Verdana" font-size="11" style="none">180 km</text>
+  <text x="1140.0" y="520" font-family="Verdana" font-size="11" style="none">188.0 km</text>
+  <polyline points="80.0,500 80.0,246.08499999999998 95.85531914893618,241.78499999999997 103.84042553191489,238.99 114.29574468085106,231.25 121.93617021276596,234.04499999999996 130.43829787234043,232.11 150.6595744680851,247.80499999999998 198.3404255319149,275.53999999999996 209.82978723404256,299.405 244.8723404255319,303.91999999999996 267.8510638297872,298.975 334.48936170212767,275.11 418.93617021276594,271.885 497.063829787234,340.47 532.6808510638298,351.22 556.2340425531916,342.405 579.7872340425531,311.65999999999997 609.6595744680851,206.31 626.3191489361701,186.315 644.7021276595744,228.88500000000005 706.1702127659574,349.5 717.6595744680851,350.36 844.0425531914894,350.36 895.7446808510639,285.21500000000003 907.2340425531914,265.65 947.4468085106383,212.76 972.7234042553191,164.59999999999997 1004.8936170212767,192.55 1142.7659574468084,192.55 1160.0,96.66000000000003 1160.0,500 80.0,500" stroke="red" stroke-width="3" fill="red" />
+  <text x="80" y="35" font-family="Verdana" font-size="22" style="font-weight: bold;">La Calahorra - Collado del Alguacil</text>
+  <text x="80.0" y="535" font-family="Verdana" font-size="13" style="writing-mode: tb; glyph-orientation-vertical: 0;">SALIDA</text>
+  <text x="1160.0" y="535" font-family="Verdana" font-size="13" style="writing-mode: tb; glyph-orientation-vertical: 0;">META</text>
+  <line x1="907.2340425531914" y1="265.65" x2="907.2340425531914" y2="500" stroke="black" stroke-width="1" />
+  <text x="911.2340425531914" y="535" font-family="Verdana" font-size="12" style="writing-mode: tb; glyph-orientation-vertical: 0;">Güejar Sierra - 1090.0 m</text>
+  <line x1="972.7234042553191" y1="164.59999999999997" x2="972.7234042553191" y2="500" stroke="black" stroke-width="1" />
+  <text x="976.7234042553191" y="535" font-family="Verdana" font-size="12" style="writing-mode: tb; glyph-orientation-vertical: 0;">Puerto de El Duque - 1560.0 m</text>
+</svg>

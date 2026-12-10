@@ -1,0 +1,201 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Stepan Maksymiuk                  */
+/*  Correo electrónico (uniovi): uo309076@uniovi.es         */
+/*  Grupo de laboratorio: L-4                */
+/* ***************************************/
+
+/* Gama cromática
+Comprobado con https://webaim.org/resources/contrastchecker/
+AAA: ratio mínimo 7:1 texto normal y 4.5:1 texto grande
+
+Color principal ROJO OSCURO (#8B0000) se puede combinar con:
+- Color secundario (#FFF0E0) - Contraste de 8.96:1 (AAA)
+- Color blanco (#FFFFFF) - Contraste de 10.01:1 (AAA)
+- Color negro (#000000) - Contraste de 2.10:1 (NO CONTRASTA) - combinación descartada
+
+Color secundario CREMA (#FFF0E0) se puede combinar con:
+- Color principal (#8B0000) - Contraste de 8.96:1 (AAA)
+- Color negro (#000000) - Contraste de 18.79:1 (AAA)
+- Color blanco (#FFFFFF) - Contraste de 1.12:1 (NO CONTRASTA) - combinación descartada
+
+Color blanco (#FFFFFF)
+- Contraste de 21:1 con el color negro (AAA)
+- Contraste de 10.01:1 con el color principal (AAA)
+
+Color negro (#000000)
+- Contraste de 21:1 con el color blanco (AAA)
+- Contraste de 18.79:1 con el color secundario (AAA)
+
+Uso en el proyecto:
+- Cabecera y pie: fondo principal, texto blanco (10.01:1)
+- Título h1 de la cabecera: texto secundario sobre fondo principal (8.96:1)
+- Encabezados h2-h6: texto principal sobre fondo blanco (10.01:1)
+- Opción actual del menú: fondo secundario, texto principal (8.96:1)
+- Encabezados de la tabla: fondo principal, texto blanco (10.01:1)
+- Celdas de la tabla: fondo secundario, texto negro (18.79:1)
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #8B0000;
+    --color-secundario: #FFF0E0;
+    --color-blanco: #FFFFFF;
+    --color-negro: #000000;
+}
+
+/* Tarea 7.2 (tipografía) y Tarea 8.5 (colores generales) */
+/* Especificidad: 001 */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Tarea 8.5: Cabecera y pie de página */
+/* Especificidad: 001, 001 */
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Los enlaces no heredan el color del padre (el navegador les aplica su propio color),
+   por eso se establece explícitamente el blanco: contraste 10.01:1 con el fondo principal */
+/* Especificidad: 002, 002 */
+header a, footer a {
+    color: var(--color-blanco); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal (contraste 10.01:1) */
+    text-decoration: none; /* Tarea 1.3: Elimina el subrayado por defecto */
+}
+
+/* Tarea 8.5: Elementos de encabezado (h1, h2, h3, etc.) */
+/* Especificidad: 001, 001, 001, 001, 001, 001 */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-principal); /*ADVERTENCIA: color de fondo heredado de body --color-blanco (contraste 10.01:1) */
+}
+
+/* Enlace del título principal de la cabecera: secundario sobre principal (8.96:1) */
+/* Especificidad: 003 */
+header h1 a {
+    color: var(--color-secundario); /*ADVERTENCIA: color de fondo heredado de header --color-principal (contraste 8.96:1) */
+}
+
+/* Especificidad: 012 */
+nav a[aria-current="page"] {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 4px; 
+}
+
+/* Especificidad: 004 (4 elementos: div, search, nav, ol) */
+div:has(search) + nav > ol {
+    font-size: 0.85em; /* Reduce el tamaño del texto usando medidas relativas (em) */
+    list-style: none; /* Elimina la numeración por defecto (1., 2., 3.) */
+    padding-left: 0; /* Elimina el espacio vacío a la izquierda que ponen los navegadores a las listas */
+    margin: 10px 0; /* Da un poco de margen superior e inferior para que respire */
+}
+
+/* Especificidad: 005 (5 elementos: div, search, nav, ol, li) */
+div:has(search) + nav > ol > li {
+    display: inline; /* Convierte los elementos de bloque (verticales) en línea (horizontales) */
+}
+
+/* Especificidad: 015 (5 elementos + 1 pseudoclase :last-child) */
+div:has(search) + nav > ol > li:last-child {
+    font-weight: bold; /* Destaca el texto del documento actual en negrita */
+}
+
+/* Tarea 3.6: Estilo del primer elemento (Nombre del ciclista) */
+/* Especificidad: 014 (4 elementos: section, picture, ul, li + 1 pseudoclase) */
+section:has(picture) ul li:first-child {
+    font-size: 1.5em; /* Tamaño de letra relativo más grande */
+    font-weight: bold;
+}
+
+/* Tarea 3.6: Estilo del tercer elemento (Nacionalidad) */
+/* Especificidad: 014 (4 elementos + 1 pseudoclase) */
+section:has(picture) ul li:nth-child(3) {
+    font-size: 1.5em; /* Mismo tamaño relativo que el nombre, pero sin negrita */
+}
+
+/* Tarea 3.6: Estilo del cuarto elemento (Equipo) */
+/* Especificidad: 014 (4 elementos + 1 pseudoclase) */
+section:has(picture) ul li:nth-child(4) {
+    font-weight: bold; /* Nombre del equipo en negrita */
+}
+
+/* Tarea 8.3: Estilo visual accesible para la tabla */
+/* Especificidad: 001 */
+table {
+    border-collapse: collapse; /* Une los bordes de las celdas */
+    width: 100%;
+    max-width: 400px; /* Evita que la tabla sea desproporcionadamente ancha */
+    margin: 20px 0;
+}
+
+/* Especificidad: 001 */
+caption {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+/* Especificidad: 002 */
+table th {
+    background-color: var(--color-principal); /* Fondo rojo oscuro */
+    color: var(--color-blanco); /* Texto blanco (Contraste AAA) */
+    padding: 10px;
+    border: 1px solid var(--color-secundario); /* Distinto del fondo para que el borde sea visible */
+    text-align: left;
+}
+
+/* Especificidad: 002 */
+table td {
+    background-color: var(--color-secundario); /*ADVERTENCIA: color de texto heredado de body --color-negro (contraste 18.79:1) */
+    padding: 10px;
+    border: 1px solid var(--color-principal); /* Borde rojo oscuro */
+    text-align: center;
+}
+
+/* P9 Ejercicio 3: aspecto del botón del menú para móviles (secundario sobre principal, 8.96:1) */
+/* Especificidad: 002 */
+header > button {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    border: none;
+    border-radius: 4px;
+    font-size: 1.5em;
+    padding: 0 0.4em;
+    cursor: pointer;
+}
+
+/* P9 Ejercicio 4: campo de búsqueda sin borde (el borde lo tiene el elemento search) */
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
+}
+
+/* P9 Ejercicio 4: la lupa indica que se puede pulsar */
+/* Especificidad: 003 */
+search label img {
+    cursor: pointer;
+}
+
+/* P11 Ejercicio 1: enlace Admin del área de herramientas sin subrayado y con el color principal */
+/* Especificidad: 003 */
+div:has(search) > a {
+    color: var(--color-principal); /*ADVERTENCIA: color de fondo heredado de body --color-blanco (contraste 10.01:1) */
+    text-decoration: none;
+}
+
+/* P11 Ejercicio 1: el enlace Admin destaca en negrita cuando es la página actual (admin.php) */
+/* Especificidad: 013 */
+div:has(search) > a[aria-current="page"] {
+    font-weight: bold;
+}

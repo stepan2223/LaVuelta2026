@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<etapa xmlns="http://www.uniovi.es" 
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+       xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+
+    <nombre>La Calahorra - Collado del Alguacil</nombre>
+
+    <numero>20</numero>
+
+    <longitud unidad="km">186.8</longitud>
+
+    <fecha>12/09/2026</fecha>
+
+    <ganador>
+
+        <tiempo>04:58:01</tiempo>
+
+        <velocidadMedia unidad="km/h">37.6</velocidadMedia>
+
+    </ganador>
+
+    <desnivel unidad="m">4849</desnivel>
+
+    <salida>La Calahorra</salida>
+
+    <meta>Collado del Alguacil</meta>
+
+    <tipo>montaña</tipo>
+
+    <referencias>
+
+        <referencia>https://www.lavuelta.es/es/etapa-20</referencia>
+
+        <referencia>https://racecenter.lavuelta.es/es/20</referencia>
+
+        <referencia>https://www.procyclingstats.com/race/vuelta-a-espana/2026/stage-20</referencia>
+
+        <referencia>https://www.rtve.es/deportes/20260911/vuelta-espana-2026-perfil-recorrido-hora-donde-ver-claves-etapa-20/17177365.shtml</referencia>
+
+    </referencias>
+
+    <fotografias>
+
+        <foto>multimedia/salida.jpg</foto>
+
+        <foto>multimedia/meta.jpg</foto>
+
+    </fotografias>
+
+    <videos>
+
+        <video></video>
+
+    </videos>
+
+    <podcasts>
+
+        <podcast></podcast>
+
+    </podcasts>
+
+    <coordenadasSalida>
+
+        <longitud unidad="grados">-3.0872</longitud>
+
+        <latitud unidad="grados">37.1789</latitud>
+
+        <altitud unidad="m">1181</altitud>
+
+    </coordenadasSalida>
+
+    <coordenadasMeta>
+
+        <longitud unidad="grados">-3.3691</longitud>
+
+        <latitud unidad="grados">37.1745</latitud>
+
+        <altitud unidad="m">1876</altitud>
+
+    </coordenadasMeta>
+
+    <hitos>
+
+        <sprintIntermedio>
+
+            <nombre>Güejar Sierra</nombre>
+
+            <longitud unidad="grados">-3.440</longitud>
+
+            <latitud unidad="grados">37.160</latitud>
+
+            <altitud unidad="m">1090</altitud>
+
+            <distancia unidad="km">144.0</distancia>
+
+        </sprintIntermedio>
+
+        <sprintIntermedio>
+
+            <nombre>Puerto de El Duque</nombre>
+
+            <longitud unidad="grados">-3.47</longitud>
+
+            <latitud unidad="grados">37.14</latitud>
+
+            <altitud unidad="m">1560</altitud>
+
+            <distancia unidad="km">155.4</distancia>
+
+        </sprintIntermedio>
+
+    </hitos>
+
+    <puntosAnonimos>
+
+        <punto>
+
+            <longitud unidad="grados">-3.118132</longitud>
+
+            <latitud unidad="grados">37.178168</latitud>
+
+            <altitud unidad="m">1201</altitud>
+
+            <distancia unidad="km">2.76</distancia>
+
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.132735</longitud>
+
+            <latitud unidad="grados">37.181221</latitud>
+
+            <altitud unidad="m">1214</altitud>
+
+            <distancia unidad="km">4.15</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.141181</longitud>
+
+            <latitud unidad="grados">37.172745</latitud>
+
+            <altitud unidad="m">1250</altitud>
+
+            <distancia unidad="km">5.97</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.152198</longitud>
+
+            <latitud unidad="grados">37.179903</latitud>
+
+            <altitud unidad="m">1237</altitud>
+
+            <distancia unidad="km">7.30</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.166155</longitud>
+
+            <latitud unidad="grados">37.175729</latitud>
+
+            <altitud unidad="m">1246</altitud>
+
+            <distancia unidad="km">8.78</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.154838</longitud>
+
+            <latitud unidad="grados">37.203337</latitud>
+
+            <altitud unidad="m">1173</altitud>
+
+            <distancia unidad="km">12.3</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.134571</longitud>
+
+            <latitud unidad="grados">37.275461</latitud>
+
+            <altitud unidad="m">1044</altitud>
+
+            <distancia unidad="km">20.6</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.121588</longitud>
+
+            <latitud unidad="grados">37.287374</latitud>
+
+            <altitud unidad="m">933</altitud>
+
+            <distancia unidad="km">22.6</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.170839</longitud>
+
+            <latitud unidad="grados">37.319810</latitud>
+
+            <altitud unidad="m">912</altitud>
+
+            <distancia unidad="km">28.7</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.208230</longitud>
+
+            <latitud unidad="grados">37.304589</latitud>
+
+            <altitud unidad="m">935</altitud>
+
+            <distancia unidad="km">32.7</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.315717</longitud>
+
+            <latitud unidad="grados">37.276539</latitud>
+
+            <altitud unidad="m">1046</altitud>
+
+            <distancia unidad="km">44.3</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.435354</longitud>
+
+            <latitud unidad="grados">37.216500</latitud>
+
+            <altitud unidad="m">1061</altitud>
+
+            <distancia unidad="km">59.0</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.527238</longitud>
+
+            <latitud unidad="grados">37.158118</latitud>
+
+            <altitud unidad="m">742</altitud>
+
+            <distancia unidad="km">72.6</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.588806</longitud>
+
+            <latitud unidad="grados">37.164985</latitud>
+
+            <altitud unidad="m">692</altitud>
+
+            <distancia unidad="km">78.8</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.566811</longitud>
+
+            <latitud unidad="grados">37.137599</latitud>
+
+            <altitud unidad="m">733</altitud>
+
+            <distancia unidad="km">82.9</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.530885</longitud>
+
+            <latitud unidad="grados">37.129930</latitud>
+
+            <altitud unidad="m">876</altitud>
+
+            <distancia unidad="km">87.0</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.499087</longitud>
+
+            <latitud unidad="grados">37.137618</latitud>
+
+            <altitud unidad="m">1366</altitud>
+
+            <distancia unidad="km">92.2</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.468931</longitud>
+
+            <latitud unidad="grados">37.137013</latitud>
+
+            <altitud unidad="m">1459</altitud>
+
+            <distancia unidad="km">95.1</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.487093</longitud>
+
+            <latitud unidad="grados">37.145706</latitud>
+
+            <altitud unidad="m">1261</altitud>
+
+            <distancia unidad="km">98.3</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.565723</longitud>
+
+            <latitud unidad="grados">37.160737</latitud>
+
+            <altitud unidad="m">700</altitud>
+
+            <distancia unidad="km">109</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.584546</longitud>
+
+            <latitud unidad="grados">37.155930</latitud>
+
+            <altitud unidad="m">696</altitud>
+
+            <distancia unidad="km">111</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.493972</longitud>
+
+            <latitud unidad="grados">37.156419</latitud>
+
+            <altitud unidad="m">696</altitud>
+
+            <distancia unidad="km">133</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.466653</longitud>
+
+            <latitud unidad="grados">37.163136</latitud>
+
+            <altitud unidad="m">999</altitud>
+
+            <distancia unidad="km">142</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.399430</longitud>
+
+            <latitud unidad="grados">37.132816</latitud>
+
+            <altitud unidad="m">1336</altitud>
+
+            <distancia unidad="km">151</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.466635</longitud>
+
+            <latitud unidad="grados">37.139157</latitud>
+
+            <altitud unidad="m">1430</altitud>
+
+            <distancia unidad="km">161</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.395051</longitud>
+
+            <latitud unidad="grados">37.169742</latitud>
+
+            <altitud unidad="m">1430</altitud>
+
+            <distancia unidad="km">185</distancia>
+
+        </punto>
+
+        <punto>
+
+            <longitud unidad="grados">-3.369136</longitud>
+
+            <latitud unidad="grados">37.174575</latitud>
+
+            <altitud unidad="m">1876</altitud>
+
+            <distancia unidad="km">188</distancia>
+
+        </punto>
+
+    </puntosAnonimos>
+
+    <clasificacionEtapa>
+
+        <ciclista puesto="1">Mikel Landa</ciclista>
+
+        <ciclista puesto="2" diferencia="+00:47">Tobias Halland Johannessen</ciclista>
+
+        <ciclista puesto="3" diferencia="+01:27">Ramses Debruyne</ciclista>
+
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+
+        <ciclista puesto="1">Enric Mas</ciclista>
+
+        <ciclista puesto="2" diferencia="+02:15">Primoz Roglic</ciclista>
+
+        <ciclista puesto="3" diferencia="+02:44">Felix Gall</ciclista>
+
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+
+        <equipo puesto="1">Decathlon CMA CGM Team</equipo>
+
+        <equipo puesto="2" diferencia="+39:01">XDS Astana Team</equipo>
+
+        <equipo puesto="3" diferencia="+57:36">Bahrain - Victorious</equipo>
+
+    </clasificacionEquipos>
+
+</etapa>
